@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VertragsCheck AI</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+body {
+  background: #0B1F3B;
+  color: white;
+}
+
+/* HERO */
+.hero {
+  text-align: center;
+  padding: 100px 20px;
+  background: linear-gradient(135deg, #0B1F3B, #102A52);
+}
+
+.hero h1 {
+  font-size: 42px;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  opacity: 0.8;
+  font-size: 18px;
+}
+
+.btn {
+  background: #2EE59D;
+  color: black;
+  padding: 15px 25px;
+  border-radius: 12px;
+  text-decoration: none;
+  display: inline-block;
+  margin-top: 25px;
+  font-weight: bold;
+}
+
+/* SECTION */
+section {
+  padding: 80px 20px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+/* GRID */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  color: black;
+  padding: 25px;
+  border-radius: 15px;
+}
+
+/* WARNING */
+.warning {
+  background: #FF4D4D;
+  text-align: center;
+  padding: 60px 20px;
+  font-size: 22px;
+}
+
+/* PRICING */
+.pricing {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.price-card {
+  background: white;
+  color: black;
+  padding: 30px;
+  border-radius: 15px;
+  width: 280px;
+}
+
+.highlight {
+  border: 3px solid #2EE59D;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 40px;
+  opacity: 0.6;
+}
+
+/* MOBILE */
+@media(max-width: 768px){
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<div class="hero">
+  <h1>Verstehe jeden Vertrag in 60 Sekunden</h1>
+  <p>Erkenne Risiken, Kostenfallen und verstehe alles einfach – bevor du unterschreibst.</p>
+  <a href="#" class="btn">Jetzt kostenlos prüfen</a>
+</div>
+
+<!-- PROBLEM -->
+<section>
+  <h2 style="text-align:center; margin-bottom:40px;">Warum du das brauchst</h2>
+  <div class="grid">
+    <div class="card">⚠️ Versteckte Kosten</div>
+    <div class="card">📄 Unklare Klauseln</div>
+    <div class="card">⛔ Kündigungsfallen</div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section>
+  <h2 style="text-align:center; margin-bottom:40px;">So funktioniert es</h2>
+  <div class="grid">
+    <div class="card">1. Vertrag einfügen</div>
+    <div class="card">2. Analyse starten</div>
+    <div class="card">3. Ergebnis erhalten</div>
+  </div>
+</section>
+
+<!-- WARNING -->
+<div class="warning">
+  Ein schlechter Vertrag kann dich hunderte Euro kosten!
+</div>
+
+<!-- FEATURES -->
+<section>
+  <h2 style="text-align:center; margin-bottom:40px;">Das bekommst du</h2>
+  <div class="grid">
+    <div class="card">✔ Einfache Erklärung</div>
+    <div class="card">✔ Risiko-Analyse</div>
+    <div class="card">✔ Kostenfallen erkennen</div>
+    <div class="card">✔ Bewertung (1–10)</div>
+    <div class="card">✔ Verbesserungsvorschläge</div>
+    <div class="card">✔ Kündigungswarnungen</div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section>
+  <h2 style="text-align:center; margin-bottom:40px;">Preise</h2>
+  <div class="pricing">
+
+    <div class="price-card">
+      <h3>Free</h3>
+      <p>1 Analyse</p>
+      <h2>0€</h2>
+    </div>
+
+    <div class="price-card highlight">
+      <h3>Premium</h3>
+      <p>Unbegrenzte Analysen</p>
+      <h2>9,99€/Monat</h2>
+    </div>
+
+    <div class="price-card">
+      <h3>Lifetime</h3>
+      <p>Einmal zahlen</p>
+      <h2>29€</h2>
+    </div>
+
+  </div>
+</section>
+
+<!-- CTA -->
+<section style="text-align:center;">
+  <h2>Starte jetzt</h2>
+  <p>Vermeide teure Fehler und verstehe deine Verträge sofort.</p>
+  <a href="#" class="btn">Jetzt starten</a>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  © 2026 VertragsCheck AI • Keine Rechtsberatung
+</footer>
+
+</body>
+</html>
